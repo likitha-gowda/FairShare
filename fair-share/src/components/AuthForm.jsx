@@ -6,7 +6,7 @@ export default function AuthForm() {
   const toggleForm = () => setIsLogin(!isLogin);
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-100 px-4">
+    <div className="flex items-center justify-center min-h-screen px-4">
       <div className="bg-white p-8 rounded-lg shadow-lg w-full max-w-md sm:max-w-lg md:max-w-xl lg:max-w-2xl">
         <h2 className="text-2xl md:text-3xl font-bold mb-6 text-center">
           {isLogin ? "Login" : "Register"}
